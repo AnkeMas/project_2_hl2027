@@ -1,0 +1,7 @@
+case,femur_ml,hip_ml,femur_dice,femur_hausdorff_mm,hip_dice,hip_hausdorff_mm,seeds_off_bone
+common_40,116.7,302.8,0.944,8.9,0.953,15.1,4
+common_41,138.9,344.4,0.959,10.1,0.926,26.4,3
+common_42,110.6,295.1,0.938,13.0,0.934,25.0,3
+g1_54,105.5,304.0,,,,,4
+g1_55,166.2,353.8,,,,,3
+g1_56,215.0,392.6,,,,,0
